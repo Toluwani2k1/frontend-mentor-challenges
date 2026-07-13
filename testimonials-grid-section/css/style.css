@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    font-weight: var(--font-weight-normal);
+    background-color: var(--grey-100);
+    color: var(--grey-500);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: grid;
+    padding: 2rem;
+    align-items: center;
+}
+
+.testimonials {
+    display: grid;
+    gap: 1.5;
+    max-width: 1440px;
+    margin: 0 auto;
+    grid-template-columns: 1fr;
+}
+
+.card {
+    padding: 2rem;
+    border-radius: 0.65rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card_daniel {
+    grid-area: daniel;
+    background-color: var(--purple-500);
+    color: var(--white);
+    background-image: url(../assets/img/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: top right 2rem;
+}
+.card_jonathan {
+    grid-area: jonathan;
+    background-color: var(--grey-500);
+    color: var(--white);
+}
+.card_kira {
+    grid-area: kira;
+    background-color: var(--white);
+    color: var(--grey-500);
+}
+.card_jeanette {
+    grid-area: jeanette;
+    background-color: var(--white);
+    color: var(--grey-500);
+}
+.card_patrick {
+    grid-area: patrick;
+    background-color: var(--dark-blue);
+    color: var(--white);
+}
+
+.card_header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.img_avatar {
+    width:2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.card_name {
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-bold);
+}
+
+.card_status {
+    font-size: 0.75rem;
+    opacity: 0.5;
+}
+
+.headline-quote {
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.card-quote {
+    font-size: 0.8125rem;
+    opacity: 0.7;
+    line-height: 1.5
+}
+
+
+a:focus-visible {
+  outline: 2px solid var(--purple-500);
+  outline-offset: 2px;
+}
+
+
+/* media queries */
+@media (min-width: 768px) {
+    .testimonials {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "daniel daniel jonathan kira"
+            "jeanette patrick patrick kira";
+    }
+}
+
+@media (min-width: 1024px) {
+    .testimonials {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "daniel daniel jonathan kira"
+            "jeanette patrick patrick kira";
+    }
+}
+
+@media (min-width: 660px) {
+    .testimonials {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
