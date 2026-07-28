@@ -1,5 +1,4 @@
 :root {
-    /* Colors */
     --purple-50: hsl(260, 100%, 95%);
     --purple-300: hsl(264, 82%, 80%);
     --purple-500: hsl(263, 55%, 52%);
@@ -11,8 +10,12 @@
     --dark-blue: hsl(219, 29%, 14%);
     --black: hsl(0, 0%, 7%);
 
-    /* Fonts */
-    --font-family: 'barlow semi condensed', sans-serif;
+    --font-size-para: 13px;
+    --font-size-med: 16px;
+    --font-size-header: 20px;
+
+    --font-family: 'Barlow Semi Condensed', sans-serif;
+
     --font-weight-normal: 500;
     --font-weight-bold: 600;
 }

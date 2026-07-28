@@ -1,6 +1,6 @@
 # Frontend Mentor - Testimonials grid section solution
 
-This is a solution to the [Testimonials grid section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Testimonials grid section challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/testimonials-grid-section-Nnw6J7Un7). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -13,11 +13,7 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -29,15 +25,8 @@ Users should be able to:
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Desktop view](../project2/assets/img/Desktop_screen_screenshot.png)
+![Mobile view](../project2/assets/img/mobile-design.jpg)
 
 ### Links
 
@@ -53,69 +42,52 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- BEM naming convention
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+This project deepened my understanding of CSS Grid and how it differs from Flexbox. I learned that Grid is the right tool for two-dimensional layouts - where you need to control both rows and columns simultaneously - while Flexbox shines for one-dimensional alignment inside components.
 
-To see how you can add code snippets, see below:
+The biggest breakthrough was `grid-template-areas`. Instead of counting line numbers, I could draw a visual map of the layout:
 
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
 ```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
+.testimonials {
+  grid-template-areas:
+    "daniel  daniel  jonathan kira"
+    "jeanette patrick patrick  kira";
 }
 ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+This made the responsive behavior incredibly clean. I only had to redraw the map at each breakpoint, while the individual cards simply flowed to wherever their name appeared.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+I also solidified my understanding of the mobile-first workflow. Starting with the simplest layout (single column) and progressively enhancing for larger screens felt natural and prevented me from fighting the cascade. My breakpoints emerged from the content - not from device widths - which is how professionals approach responsive design.
+
+BEM naming kept my CSS organized and scalable. Separating structure (.card) from theme (.card\_\_daniel) meant I could add a sixth testimonial tomorrow with zero new structural CSS — just a modifier class with colors.
+
+Finally, I learned to use opacity for text hierarchy instead of defining dozens of color shades. The quote text is the same color as the headline, just at 70% opacity. This creates visual depth while keeping the color palette maintainable.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
+I want to refine my understanding of:
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+CSS Grid auto-placement and the dense keyword — for layouts where items have varying sizes and you want to fill gaps intelligently
+
+Container Queries — media queries based on a container's width rather than the viewport, which is the future of component-based responsive design
+
+CSS Subgrid — allowing grid children to align to their parent's grid tracks, useful for complex card layouts
+
+Accessibility testing with screen readers — I added semantic HTML and focus states, but I want to verify the experience with actual assistive technology
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+CSS Grid Garden - An interactive game that taught me Grid fundamentals through play. Highly recommend for anyone struggling with track placement.
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+A Complete Guide to Grid - CSS-Tricks' reference. I kept this open in a tab the entire project. The section on grid-template-areas was especially helpful.
 
-### AI Collaboration
+BEM 101 - This article clarified why BEM matters and how it prevents specificity wars. My naming became much more intentional after reading it.
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+Every Layout - Not used directly in this project, but it shaped how I think about layout as a system of composable primitives rather than one-off solutions.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Frontend Mentor - [@Toluwani2k1](https://www.frontendmentor.io/profile/Toluwani2k1)
