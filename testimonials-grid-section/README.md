@@ -25,8 +25,8 @@ Users should be able to:
 
 ### Screenshot
 
-![Desktop view](../project2/assets/img/Desktop_screen_screenshot.png)
-![Mobile view](../project2/assets/img/mobile-design.jpg)
+![Desktop view](../testimonials-grid-section/assets/img/Desktop_screen_screenshot.png)
+![Mobile view](../testimonials-grid-section/assets/img/Mobile_screen_screenshot.jpg)
 
 ### Links
 
